@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andini Adelia Putri | Portfolio</title>
+    <meta name="description" content="Information Systems student portfolio, projects, experience and certifications.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="hero" id="home">
+        <div class="hero-stars" aria-hidden="true">
+            <img class="star star-h1" src="assets/star.png" alt="">
+            <img class="star star-h2" src="assets/star.png" alt="">
+            <img class="star star-h3" src="assets/star.png" alt="">
+            <img class="star star-h4" src="assets/star.png" alt="">
+            <img class="star star-h5" src="assets/star.png" alt="">
+            <img class="star star-h6" src="assets/star.png" alt="">
+        </div>
+        <div class="hero-content">
+            <h1 class="glass-title"><img src="assets/glass-title.png" alt="Portfolio — Andini Adelia Putri — Information Systems Student"></h1>
+        </div>
+    </section>
+    <main class="picnic" id="picnic">
+        <div class="picnic-scene">
+            <div class="picnic-stars" aria-hidden="true">
+                <img class="star star-p1" src="assets/star.png" alt="">
+                <img class="star star-p2" src="assets/star.png" alt="">
+                <img class="star star-p3" src="assets/star.png" alt="">
+                <img class="star star-p4" src="assets/star.png" alt="">
+                <img class="star star-p5" src="assets/star.png" alt="">
+                <img class="star star-p6" src="assets/star.png" alt="">
+            </div>
+            <div class="blanket-content">
+                <section class="folder" aria-label="Portfolio folder">
+                    <div class="folder-tabs" role="group" aria-label="Portfolio sections">
+                        <button class="tab active" data-tab="about" aria-pressed="true">About</button>
+                        <button class="tab" data-tab="experience" aria-pressed="false">Experience</button>
+                        <button class="tab" data-tab="projects" aria-pressed="false">Projects</button>
+                        <button class="tab" data-tab="certificates" aria-pressed="false">Certificates</button>
+                    </div>
+                    <div class="folder-cover">
+                        <div class="paper-stack">
+                            <article class="folder-paper" id="folder-content" aria-live="polite"></article>
+                        </div>
+                    </div>
+                </section>
+                <section class="right-area" aria-label="Photo album">
+                    <div class="personal-items">
+                        <div class="id-card">
+                            <div class="lanyard" aria-hidden="true"></div>
+                            <div class="card-hole" aria-hidden="true"></div>
+                            <p class="university">Universitas Gunadarma</p>
+                            <button type="button" class="profile-frame" id="profile-photo" aria-label="Add your profile photo"><span class="empty-photo">+<small>Profile photo</small></span></button>
+                            <h3>Andini Adelia Putri</h3>
+                            <p>Information Systems</p>
+                            <p>Undergraduate Student</p>
+                        </div>
+                        <button class="camera-button" id="camera-button" aria-label="Browse album">
+            <img src="assets/camera.png" alt="Vintage digital camera">
+            <span>Browse album</span>
+          </button>
+                    </div>
+                    <div class="photo-gallery" id="photo-gallery"></div>
+                    <div class="gallery-controls" id="gallery-controls" hidden>
+                        <button id="previous-photos" aria-label="Previous photos">‹</button><span id="gallery-page"></span><button id="next-photos" aria-label="Next photos">›</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <footer>
+            <a href="https://github.com/andiniiadeliaa" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span>Andini Adelia Putri</span>
+            <a href="https://linkedin.com/in/andiniiadeliaaa" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </footer>
+    </main>
+    <dialog id="photo-modal">
+        <button class="close-modal" id="close-modal">×</button>
+
+        <div id="modal-photo"></div>
+        <h3 id="modal-caption"></h3>
+        <p id="modal-description"></p>
+    </dialog>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
