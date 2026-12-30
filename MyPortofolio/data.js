@@ -37,6 +37,7 @@ const portfolioData = {
                     <span>RAG</span>
                     <span>AI Workflow Integration</span>
                     <span>REST API Integration</span>
+                    <span>Machine Learning (Fundamentals)</span>
                 </div>
             </div>
 
